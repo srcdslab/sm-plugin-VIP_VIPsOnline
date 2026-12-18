@@ -36,7 +36,7 @@ public Plugin myinfo =
 	name = "[VIP] VIPs Online",
 	author = "R1KO (skype: vova.andrienko1)",
 	description = "Display the list of active vips",
-	version = "1.0.7",
+	version = "1.0.8",
 	url = "hlmod.ru"
 }
 
